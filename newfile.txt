@@ -1,0 +1,32 @@
+Created from GitBranch1
+
+git branch -M main -> changing the branch name
+git branch -a  -> list the available branches
+git branch diff [branch name] -> comparing the current branches with another branch
+git merge [branch name] -> merging the current branch with another branch 
+
+
+
+
+
+---------------------------------
+dhinesh@Arise:~/Desktop/fundamentals/learning2$ git checkout main
+Switched to branch 'main'
+
+-----------------------------------
+dhinesh@Arise:~/Desktop/fundamentals/learning2$ git diff gitbranch1
+diff --git a/newfile.txt b/newfile.txt
+deleted file mode 100644
+index a3c8580..0000000
+--- a/newfile.txt
++++ /dev/null
+@@ -1,2 +0,0 @@
+-Created from GitBranch1
+-
+diff --git a/test1.txt b/test1.txt
+index a21142e..5b2863c 100644
+--- a/test1.txt
++++ b/test1.txt
+@@ -1,5 +1 @@
+-something created
+:
