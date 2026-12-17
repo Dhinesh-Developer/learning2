@@ -1,1 +1,5 @@
 something created
+
+git branch -M main or master -> it means changing the git branch name
+git branch -a -> list the available branches
+git checkout [gitbranch1] -> changes main to another branch 

@@ -1,5 +1,6 @@
 Created from GitBranch1
 
+<<<<<<< HEAD
 git branch -M main -> changing the branch name
 git branch -a  -> list the available branches
 git branch diff [branch name] -> comparing the current branches with another branch
@@ -30,3 +31,5 @@ index a21142e..5b2863c 100644
 @@ -1,5 +1 @@
 -something created
 :
+=======
+>>>>>>> gitbranch1
